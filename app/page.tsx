@@ -20,7 +20,7 @@ export default function Home() {
                 <span className="text-white text-4xl">🌾</span>
               </div>
             </div>
-            <h1 className="text-5xl md:text-6xl font-bold text-sky-900 mb-6 leading-tight">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-sky-900 mb-6 leading-tight break-words" style={{ overflowWrap: 'anywhere' }}>
               OpenAgricultureDiary
             </h1>
             <p className="text-xl md:text-2xl text-sky-700 mb-8 leading-relaxed">
