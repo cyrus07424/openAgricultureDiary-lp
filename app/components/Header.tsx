@@ -11,11 +11,11 @@ export default function Header() {
     <header className="bg-white/90 backdrop-blur-sm shadow-md fixed top-0 left-0 right-0 z-50">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
-          <Link href="/" className="flex items-center space-x-2">
+          <Link href="/" className="flex items-center space-x-2 min-w-0">
             <div className="w-8 h-8 bg-gradient-to-br from-sky-400 to-green-500 rounded-full flex items-center justify-center">
               <span className="text-white font-bold text-sm">🌾</span>
             </div>
-            <span className="text-xl font-bold text-sky-900">OpenAgricultureDiary</span>
+            <span className="text-lg sm:text-xl font-bold text-sky-900 truncate">OpenAgricultureDiary</span>
           </Link>
 
           {/* Desktop Navigation */}
