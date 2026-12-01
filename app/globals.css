@@ -22,6 +22,10 @@
   --color-green-dark: var(--green-dark);
 }
 
+h1, h2, h3, h4 {
+  overflow-wrap: anywhere;
+}
+
 body {
   background: linear-gradient(to bottom, var(--sky-light), var(--background));
   color: var(--foreground);
