@@ -7,11 +7,11 @@ import GoogleAdSense from "./components/GoogleAdSense";
 
 export const metadata: Metadata = {
   title: "OpenAgricultureDiary - オープンソース農業日誌管理ツール",
-  description: "誰でも使いやすい農業日誌管理ツール。作物の栽培記録、圃場管理、収穫管理を効率的に行えるオープンソースアプリケーションです。",
-  keywords: "農業, 農業日誌, 栽培記録, 圃場管理, 収穫管理, オープンソース",
+  description: "誰でも使いやすい農業日誌管理ツール。作物の栽培記録、圃場管理、作業履歴、農薬管理や土壌診断を効率的に行えるオープンソースアプリケーションです。",
+  keywords: "農業, 農業日誌, 栽培記録, 圃場管理, 作業履歴, 農薬管理, 土壌診断, オープンソース",
   openGraph: {
     title: "OpenAgricultureDiary - オープンソース農業日誌管理ツール",
-    description: "誰でも使いやすい農業日誌管理ツール。作物の栽培記録、圃場管理、収穫管理を効率的に行えるオープンソースアプリケーションです。",
+    description: "誰でも使いやすい農業日誌管理ツール。作物の栽培記録、圃場管理、作業履歴、農薬管理や土壌診断を効率的に行えるオープンソースアプリケーションです。",
     type: "website",
   },
 };

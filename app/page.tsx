@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: "OpenAgricultureDiary - オープンソース農業日誌管理ツール",
-  description: "誰でも使いやすい農業日誌管理ツール。作物の栽培記録、圃場管理、収穫管理を効率的に行えるオープンソースアプリケーションです。"
+  description: "誰でも使いやすい農業日誌管理ツール。作物の栽培記録、圃場管理、作業履歴、農薬管理や土壌診断を効率的に行えるオープンソースアプリケーションです。"
 };
 
 export default function Home() {
@@ -28,7 +28,7 @@ export default function Home() {
               <span className="font-semibold text-green-700">オープンソース農業日誌管理ツール</span>
             </p>
             <p className="text-lg text-sky-600 mb-12 max-w-2xl mx-auto leading-relaxed">
-              作物の栽培記録、圃場管理、収穫管理を効率的に行い、<br />
+              作物の栽培記録、圃場管理、作業履歴や農薬・土壌診断の記録を効率的に行い、<br />
               あなたの農作業をもっとスマートに。
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -80,17 +80,17 @@ export default function Home() {
               </div>
               <h3 className="text-xl font-bold text-green-800 mb-4">圃場管理</h3>
               <p className="text-green-600 leading-relaxed">
-                複数の圃場を効率的に管理。面積、土壌情報、作付け計画などを視覚的に把握できます。
+                複数の圃場を地図で視覚的に管理。土壌診断の履歴も記録でき、圃場ごとの状態を把握できます。
               </p>
             </div>
 
             <div className="bg-gradient-to-br from-yellow-50 to-orange-50 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
               <div className="w-16 h-16 bg-gradient-to-br from-yellow-400 to-orange-400 rounded-full flex items-center justify-center mb-6">
-                <span className="text-white text-2xl">📈</span>
+                <span className="text-white text-2xl">🧪</span>
               </div>
-              <h3 className="text-xl font-bold text-orange-800 mb-4">収穫・売上管理</h3>
+              <h3 className="text-xl font-bold text-orange-800 mb-4">農薬管理</h3>
               <p className="text-orange-600 leading-relaxed">
-                収穫量の記録から売上の管理まで。経営分析に必要なデータを自動で集計します。
+                農薬登録情報の確認や、自分の農薬定義の登録が可能。作業履歴と紐付けて、年度ごとの使用集計や散布記録のCSV出力ができます。
               </p>
             </div>
           </div>
