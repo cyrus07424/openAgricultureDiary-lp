@@ -42,7 +42,16 @@ export default function Footer() {
 
           {/* Contact and Links */}
           <div className="space-y-4">
-            <h3 className="text-lg font-semibold">お問い合わせ</h3>
+            <h3 className="text-lg font-semibold">
+              <a
+                href="https://github.com/cyrus07424/openAgricultureDiary/issues"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-white transition-colors"
+              >
+                お問い合わせ
+              </a>
+            </h3>
             <div className="space-y-2">
               <a 
                 href="https://github.com/cyrus07424/openAgricultureDiary" 
