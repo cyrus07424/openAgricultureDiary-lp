@@ -90,7 +90,7 @@ export default function Home() {
               </div>
               <h3 className="text-xl font-bold text-orange-800 mb-4">農薬管理</h3>
               <p className="text-orange-600 leading-relaxed">
-                農薬登録情報の確認や、自分の農薬定義の登録が可能。作業履歴と紐付けて、年度ごとの使用集計や散布記録のCSV出力ができます。
+                農薬登録情報の確認や、自分の農薬定義の登録が可能。作業履歴と紐付けて、年ごとの使用集計や散布記録のCSV出力ができます。
               </p>
             </div>
           </div>
