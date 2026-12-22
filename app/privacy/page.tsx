@@ -133,7 +133,7 @@ export default function Privacy() {
 
             <div className="bg-sky-50 p-6 rounded-lg mt-12">
               <p className="text-sm text-gray-600">
-                最終更新日: 2025年1月1日<br />
+                最終更新日: 2026年12月22日<br />
                 本プライバシーポリシーについてご質問がある場合は、GitHubリポジトリまでお問い合わせください。
               </p>
             </div>
